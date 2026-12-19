@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="crypt_void">#0D0B0A</color>
+    <color name="torch_amber">#D98A3C</color>
+    <color name="iron_surface">#2A2622</color>
+    <color name="parchment_bone">#EAE0D0</color>
+</resources>

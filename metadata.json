@@ -1,0 +1,6 @@
+{
+  "name": "Ironbound",
+  "description": "Gritty overhead physics-based roguelike dungeon crawler with dynamic torchlight shadows, twin-stick momentum melee combat, realistic durability- and skill-gated loot with enchanted variants, and dual Pilgrim and Ironclad local-save modes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
